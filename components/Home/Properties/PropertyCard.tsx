@@ -56,7 +56,7 @@ const PropertyCard = ({ property }: Props) => {
             <p className="text-xs text-gray-600">{property.size} sqrt</p>
           </div>
         </div>
-        <div className="w-full h-[1.2px] mt-4 mb-4 bg-gray-500 opacity-15 "></div>
+        <div className="w-full h-[1.2px] mt-4 mb-4 bg-gray-500/15 "></div>
         <div className="flex items-center justify-between">
           <h1 className="text-xs text-gray-600">For Rent</h1>
           <div className="flex items-center space-x-4 text-gray-500">

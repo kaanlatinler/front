@@ -9,9 +9,14 @@ const AppartmentType = () => {
       <div className="w-[80%] mx-auto">
         <SectionHeading heading="Appartment Types" />
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 mt-10 md: mt-20 gap-8 items-center">
-          {appartmentTypeData.map((item) => {
+          {appartmentTypeData.map((item, index) => {
             return (
-              <div key={item.id}>
+              <div
+                key={item.id}
+                data-aos="zoom-in"
+                data-aos-delay={`${index * 150}`}
+                data-aos-anchor-placement="top-center"
+              >
                 <AppartmentTypeCard type={item} />
               </div>
             );

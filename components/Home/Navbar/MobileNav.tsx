@@ -14,7 +14,7 @@ const MobileNav = ({ showNav, closeNav }: Props) => {
     <div>
       {/* Overlay */}
       <div
-        className={`transform ${navOpen} fixed transition-all duration-500 inset-0 z-[1000] bg-black opacity-70 w-full h-screen ${navOpen}`}
+        className={`transform ${navOpen} fixed transition-all duration-500 inset-0 z-[1000] bg-black/70 w-full h-screen ${navOpen}`}
       ></div>
 
       {/* NavLinks */}
